@@ -1,0 +1,4 @@
+interface:
+  display_name: Roblox Studio Setup
+  short_description: Open a Roblox experience and verify Studio MCP access
+  default_prompt: "Use $roblox-studio-setup to launch Studio, let me sign in, and connect to my game by name."
